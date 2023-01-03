@@ -8,4 +8,4 @@ Any extra details may need to be animated separately, however, the KVehicleAnimI
 
 ![Get Vehicle Node with the Get Vehicle State Data Node](/Hamsterdam117/KinematicVehiclePlugin/blob/main/GitHub-Wiki-Files/Images/GetVehicleStateDataNode.png)
 
-Also, a few extra things to animate I show in [Further Animations](./Further Animations).
+Also, a few extra things to animate I show in [Further Animations](./Further-Animations).
