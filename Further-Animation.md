@@ -1,0 +1,1 @@
+If there are more details that are needed to be animated, the KVehicleAnimInstance has a “Get Vehicle“ node in the Event Graph that can be used to get the vehicle’s state data if needed for animation.
