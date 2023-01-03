@@ -1,0 +1,1 @@
+This page gives a quick overview of how to set up the plugin and set up a base vehicle class and a child vehicle class.
