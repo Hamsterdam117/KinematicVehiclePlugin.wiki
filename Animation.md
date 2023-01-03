@@ -7,7 +7,6 @@ This plugin provides it’s own solution for vehicle animation. To add animation
 * [Interior Handler Node](./Interior-Handler-Node)
 
 <br clear="right"/>
-<br />
 
 Any extra details may need to be animated separately, however, the KVehicleAnimInstance class provides a GetVehicle node which allows you to get the vehicle's state data if needed for the animations.
 
