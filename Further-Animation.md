@@ -1,5 +1,5 @@
 ## Radiator Fan
-A simple consistently rotating radiator fan can be created with the following nodes in the event graph and animation graph. Getting the engine RPM can be used to change the speed of the fan based on the engine to make it more realistic.
+A simple consistently rotating radiator fan can be created with the following nodes in the event graph and animation graph. Getting the engine RPM can be used to change the speed of the fan based on the engine to make it more realistic for some vehicles.
 
 <img align="center" src="/Hamsterdam117/KinematicVehiclePlugin/blob/main/GitHub-Wiki-Files/Images/RadiatorFan_EventGraph.png">
 <br />
