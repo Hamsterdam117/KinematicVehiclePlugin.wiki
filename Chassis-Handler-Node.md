@@ -1,1 +1,1 @@
-Chassis Handler
+The Chassis Handler node animates the exterior components of the vehicle such as suspension, steering rod and drive shaft.
