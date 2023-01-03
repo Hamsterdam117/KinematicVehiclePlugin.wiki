@@ -1,0 +1,1 @@
+This plugin provides it’s own solution for vehicle animation. To add animation to the vehicles, an animation blueprint descended from KVehicleAnimInstance is needed as it provides 3 nodes to use depending on the level of animation detail required for the vehicle.
