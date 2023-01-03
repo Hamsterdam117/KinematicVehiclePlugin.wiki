@@ -1,3 +1,6 @@
 * [User Documentation](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/User-Documentation)
     * [Quick Setup Guide](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Quick-Setup-Guide)
     * [Animation](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Animation)
+        * [Wheel Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Wheel-Handler-Node)
+        * [Chassis Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Chassis-Handler-Node)
+        * [Interior Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Interior-Handler-Node)
