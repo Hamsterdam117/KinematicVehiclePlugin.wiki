@@ -4,3 +4,4 @@
         * [Wheel Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Wheel-Handler-Node)
         * [Chassis Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Chassis-Handler-Node)
         * [Interior Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Interior-Handler-Node)
+        * [Further Animation](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Further-Animation)
