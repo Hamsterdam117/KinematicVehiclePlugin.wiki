@@ -8,7 +8,7 @@ This node also supports wheel knuckle bones, for if the vehicle mesh has brake c
 
 <img align="right" width="30%" src="/Hamsterdam117/KinematicVehiclePlugin/blob/main/GitHub-Wiki-Files/Images/LateralSuspensionTravel.png">
 <br />
-If the vehicle mesh also has visible suspension arm bones, you may want the suspension travel to move realistically inwards to appear to be connected to the arm bone (see image on the right). There is an option to change the rotation axis of this swinging motion if the vehicle has a trailing arm suspension.
+If the vehicle mesh also has visible suspension arm bones (animated using the Chassis Handler Node), you may want the suspension travel to move realistically inwards to appear to be connected to the arm bone (see image on the right). There is an option to change the rotation axis of this swinging motion if the vehicle has a trailing arm suspension.
 
 <br /><br />
 Each wheel in the Wheel Bones Array has 4 variables:
