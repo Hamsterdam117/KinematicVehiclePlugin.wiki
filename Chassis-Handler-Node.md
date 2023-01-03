@@ -1,1 +1,3 @@
-The Chassis Handler node animates the exterior components of the vehicle such as suspension, steering rod and drive shaft.
+<img align="right" width="30%" src="/Hamsterdam117/KinematicVehiclePlugin/blob/main/GitHub-Wiki-Files/Images/ChassisHandler_Node.png">
+
+The Chassis Handler node animates the exterior components of the vehicle such as suspension and steering rods. Many of the bones have options for if the bone is parented to a connecting bone, which is recommended if possible, as the animation will not have to do the manual positioning of these bones that it has to do otherwise. There are also options to change the axis for a lot of the bones to support different skeleton setups.
