@@ -1,6 +1,6 @@
 This plugin provides it’s own solution for vehicle animation. To add animation to the vehicles, an animation blueprint descended from KVehicleAnimInstance is needed as it provides 3 nodes to use depending on the level of animation detail required for the vehicle:
 
-* [Wheel Handler Node](wiki/Wheel-Handler-Node)
+* [Wheel Handler Node](./wiki/Wheel-Handler-Node)
 * [Chassis Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Chassis-Handler-Node)
 * [Interior Handler Node](https://github.com/Hamsterdam117/KinematicVehiclePlugin/wiki/Interior-Handler-Node)
 
