@@ -1,4 +1,4 @@
-The wheel handler node animates the wheels of the vehicle for driving, steering and suspension travel. As the wheel bones are referenced in the KVehicleDynamicsDataAsset, all data needed to animate is accessed automatically, so the node setup is straightforward.
+The Wheel Handler node animates the wheels of the vehicle for driving, steering and suspension travel. As the wheel bones are referenced in the KVehicleDynamicsDataAsset, all data needed to animate is accessed automatically, so the node setup is straightforward.
 
 This node also supports wheel knuckle bones, for if the vehicle mesh has brake callipers for example. This allows the knuckle bone to move with steering and suspension, but allows the wheel to roll separately when driving. 
 
